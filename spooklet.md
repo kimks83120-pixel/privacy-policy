@@ -24,8 +24,7 @@ Unity의 개인정보처리방침이 적용됩니다: https://unity.com/legal/pr
 
 ## 4. 앱 권한
 
-- 인터넷: 게임 엔진에 포함된 기본 권한이며, 게임 진행 상황을 전송하는 데 쓰지 않습니다.
-- 진동: 게임 엔진에 포함된 기본 권한입니다.
+- 인터넷, 네트워크 상태 확인, 절전 해제, 기기 시작 알림: 게임 엔진과 Google Play의 파일 설치 기능에 포함된 기본 권한입니다. 게임 진행 상황을 전송하는 데 쓰지 않습니다.
 
 ## 5. 개인정보의 제3자 제공
 
@@ -58,7 +57,7 @@ Unity의 개인정보처리방침이 적용됩니다: https://unity.com/legal/pr
 - The developer does not run any server and does not collect or store personal information. The game has no accounts, login, ads or in-app purchases.
 - Game progress (including the name you give your ghost), endings seen and settings are stored on your device and are not sent to the developer. If Google backup is on, this data may be backed up to your own Google account; the developer cannot access it.
 - The game is made with the Unity engine. To improve the engine, Unity may send technical information such as device model, OS version, graphics hardware and memory size to Unity Technologies. The developer does not use it to identify users. Unity's Privacy Policy applies: https://unity.com/legal/privacy-policy
-- Permissions: Internet and Vibration are default permissions included with the game engine. They are not used to send your game progress.
+- Permissions: Internet, network state, wake lock and run-at-startup are default permissions included with the game engine and the Google Play asset installer. They are not used to send your game progress.
 - The developer does not sell personal information or share it with third parties, and does not knowingly collect personal information from children.
 - Local data is deleted when the app is uninstalled or its data is cleared. Backups can be deleted in your Google account settings.
 - Any changes will be posted on this page with a new effective date.
