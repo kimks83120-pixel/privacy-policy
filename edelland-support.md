@@ -15,7 +15,7 @@
 진행할 때마다 자동으로 저장돼요. 메뉴의 저장 화면에서 저장 칸 1~5에 직접 저장할 수도 있어요.
 
 **폰을 바꾸면 이어서 할 수 있나요?**
-저장은 기기 안에만 있고, 게임 자체의 클라우드 저장은 아직 없어요. 앱을 지우면 저장도 함께 지워지니 주의해 주세요.
+네. iPhone과 iPad에서는 iCloud에 로그인되어 있으면 저장이 iCloud에도 올라가요. 새 기기에서 같은 Apple 계정으로 로그인하고 게임을 켠 뒤, 타이틀 화면에서 잠시 기다려 주세요. 두 기기에서 따로 진행했다면 어느 저장을 쓸지 게임이 물어봐요. iCloud를 쓰지 않으면 저장은 기기 안에만 있고, 앱을 지우면 함께 지워지니 주의해 주세요.
 
 **글씨와 단추가 너무 작아요.**
 설정의 [글씨와 단추]에서 작게, 보통, 크게 중에 고를 수 있어요. 전투에서는 두 손가락으로 화면을 넓히거나 좁힐 수 있어요.
@@ -38,7 +38,7 @@
 
 For questions or problems, please email **kimks83120@gmail.com** with your device model, game version and a short description of the issue.
 
-- **Saving:** the game saves automatically as you play, and you can also save to slots 1 to 5 from the menu. Saves are stored on the device only and are deleted with the app.
+- **Saving:** the game saves automatically as you play, and you can also save to slots 1 to 5 from the menu. If your iPhone or iPad is signed in to iCloud, saves are also kept in your own iCloud account, so you can continue on another device with the same Apple Account. Without iCloud, saves are on the device only and are deleted with the app.
 - **Text size and difficulty** can be changed in Settings.
 - Refunds for any purchase are handled by the App Store: https://reportaproblem.apple.com
 

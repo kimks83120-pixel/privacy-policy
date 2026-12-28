@@ -9,10 +9,12 @@
 
 ## 2. 기기에 저장되는 정보
 
-다음 정보는 사용자의 기기에 저장되며 개발자에게 전송되지 않습니다.
+다음 정보는 사용자의 기기에 저장되며 개발자에게 전송되지 않습니다. 기기가 iCloud에 로그인되어 있으면 아래처럼 사용자 본인의 iCloud에도 저장됩니다.
 
 - 게임 진행 상황과 저장 파일 (플레이 시간 포함)
 - 난이도, 음량, 글씨 크기 등 설정
+
+**iCloud 저장 (iPhone, iPad):** 기기가 iCloud에 로그인되어 있으면 게임 저장 파일의 사본이 사용자 본인의 iCloud 계정에 저장되어, 같은 Apple 계정을 쓰는 다른 iPhone이나 iPad에서 이어서 할 수 있습니다. 이때 저장 시각, 게임 버전, 기기 종류(iPhone 또는 iPad), 기기를 구분하기 위해 게임이 무작위로 만든 번호가 함께 저장됩니다. 이 정보는 Apple의 iCloud가 보관하며 개발자는 볼 수 없습니다.
 
 기기에서 iCloud 백업 등 기기 백업을 켜 둔 경우 이 정보가 사용자 본인의 계정에 백업될 수 있으며, 개발자는 그 백업에 접근할 수 없습니다.
 
@@ -33,11 +35,12 @@ Unity의 안내에 따르면 이 기능의 개인정보는 기본적으로 90일
 
 ## 5. 개인정보의 제3자 제공
 
-개발자는 사용자의 개인정보를 판매하지 않습니다. 3번 항목의 진단 정보를 Unity Technologies가 처리하는 것 외에는 제3자에게 제공하지 않습니다.
+개발자는 사용자의 개인정보를 판매하지 않습니다. 사용자 본인의 iCloud에 저장되는 것과 3번 항목의 진단 정보를 Unity Technologies가 처리하는 것 외에는 제3자에게 제공하지 않습니다.
 
 ## 6. 데이터의 보관 및 삭제
 
 - 기기에 저장된 게임 데이터는 앱을 삭제하면 함께 삭제됩니다. 게임의 [불러오기] 화면에서 저장 칸을 하나씩 지울 수도 있습니다.
+- iCloud에 저장된 사본은 앱을 삭제해도 남습니다. iCloud에 연결된 상태로 게임에서 저장 칸을 지우면 iCloud의 저장 내용도 지워집니다. 기기 설정의 iCloud 메뉴에서도 관리할 수 있습니다.
 - 기기 백업에 남은 데이터는 기기 설정의 백업 관리에서 삭제할 수 있습니다.
 - 진단 정보의 열람이나 삭제를 원하시면 아래 이메일로 연락해 주세요.
 
@@ -66,9 +69,9 @@ Unity의 안내에 따르면 이 기능의 개인정보는 기본적으로 90일
 **Effective date: December 28, 2026**
 
 - The developer runs no server and does not ask for personal information such as your name, contact details or location. The game has no account, no login and no advertising.
-- Game progress, save files and settings are stored on your device and are not sent to the developer. If you use device backup (such as iCloud Backup), they may be backed up to your own account, which the developer cannot access.
+- Game progress, save files and settings are stored on your device and are not sent to the developer. **iCloud (iPhone and iPad):** if your device is signed in to iCloud, a copy of your save files is also kept in your own iCloud account so you can continue on another device with the same Apple Account, together with the save time, game version, device type (iPhone or iPad) and a random number the game creates to tell devices apart. The developer cannot access it. If you use device backup (such as iCloud Backup), they may be backed up to your own account, which the developer cannot access.
 - **Diagnostics (Unity):** the game is made with the Unity engine and may include Unity's diagnostics feature, which can send an installation ID, crash and error records, performance data, app usage data and technical information about the device and operating system to Unity Technologies. It is used only for the function and stability of the game, not for advertising or tracking. According to Unity, personal data in this feature is kept for 90 days by default. More: https://unity.com/legal/game-player-and-app-user-privacy-policy
 - The game does not request access to the camera, microphone, location, photos or contacts.
 - The developer does not sell personal information.
-- Data on the device is deleted when the app is deleted. To ask about access to or deletion of diagnostic data, please send an email.
+- Data on the device is deleted when the app is deleted. The iCloud copy remains; deleting a save slot in the game while connected to iCloud also removes its contents from iCloud, and you can manage it in the iCloud settings of your device. To ask about access to or deletion of diagnostic data, please send an email.
 - Contact: kimks83120@gmail.com
